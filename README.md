@@ -1,56 +1,69 @@
 # EcoMerk2
 
-**EcoMerk2** es una aplicación móvil multiplataforma que optimiza la economía del hogar mediante la comparación de precios en tiempo real entre múltiples supermercados colombianos y un asistente con inteligencia artificial.
+[**English**](README.md) | [Español](README.es.md)
 
-## Funcionalidades
+> Compare supermarket prices and get AI-powered shopping advice.
 
-- **Comparador de precios en 3 tiendas** — Busca productos simultáneamente en Éxito (VTEX), Olímpica (VTEX) y Surtifamiliar y encuentra el precio más bajo.
-- **Asistente IA (EcoIA)** — Chat inteligente que sugiere recetas basadas en tus productos favoritos, consejos de ahorro y comparaciones.
-- **Lista de compras / Favoritos** — Guarda productos, recibe el mejor precio disponible y compáralos entre tiendas con un solo toque.
-- **Alertas de precio** — Notificaciones locales cuando un producto suscrito baja al menos un 5%. Revisión automática cada 6 horas en segundo plano.
-- **Historial de precios** — Línea de tiempo con evolución de precios, tendencias y cambios porcentuales.
-- **Cifrado extremo a extremo** — RSA-2048 + AES-128-CBC en todas las comunicaciones con el backend.
+[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-6DB33F?logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 
-## Stack
+## Overview
 
-| Capa | Tecnología |
-|------|-----------|
-| Frontend | Flutter (Dart) 3.x |
-| Backend | Spring Boot — Railway |
-| Base de datos | PostgreSQL |
-| IA | OpenRouter (GPT-4 / Gemini) |
-| Cifrado | RSA-2048 + AES-128-CBC híbrido |
+EcoMerk2 is a multiplatform Flutter application that helps households compare prices across Colombian supermarkets, track price changes and receive personalized savings advice. The experience is backed by a Spring Boot and PostgreSQL platform and an AI assistant named **EcoIA**.
 
-## Instalación
+This repository contains the mobile client. The user and authentication backend lives in [`ecomerk2-users-service`](https://github.com/jose-alejandro-loaiza-lopez/ecomerk2-users-service).
 
-1. Descarga el APK desde la sección [Releases](https://github.com/jose-alejandro-loaiza-lopez/EcoMerk2/releases).
-2. En tu dispositivo Android, habilita *Instalar aplicaciones de orígenes desconocidos* en Ajustes > Seguridad.
-3. Abre el archivo `.apk` descargado y toca **Instalar**.
-4. Una vez instalada, abre EcoMerk2, regístrate y empieza a comparar.
+## Features
 
-## Desarrollo
+- Simultaneous price comparison across Éxito, Olímpica and Surtifamiliar.
+- EcoIA assistant for recipes, savings tips and product comparisons.
+- Price alerts when a product drops by at least 5%.
+- Price history with trends and percentage changes.
+- Favorites and shopping list synchronized with the backend.
+- End-to-end encryption with RSA-2048 and AES-128-CBC.
+
+## Tech Stack
+
+- Flutter and Dart
+- Spring Boot
+- PostgreSQL
+- OpenRouter
+- RSA/AES encryption
+- Docker
+
+## Getting Started
+
+### Requirements
+
+- Flutter 3.x
+- Dart 3.x
+- A running EcoMerk2 backend (see the users service repository)
+
+### Installation and run
 
 ```bash
-git clone https://github.com/jose-alejandro-loaiza-lopez/EcoMerk2.git
-cd EcoMerk2
-cp .env.example .env   # configura BASE_URL
 flutter pub get
 flutter run
 ```
 
-## API
+### Tests
 
-La documentación de la API está en [`docs.md`](docs.md).
+```bash
+flutter test
+```
 
-**Base URL (producción):** `https://usuarios-bd-production.up.railway.app/api/v1`
+### Backend
 
----
+The API and database are documented in [`ecomerk2-users-service`](https://github.com/jose-alejandro-loaiza-lopez/ecomerk2-users-service). Configure the API base URL and environment variables before running the app.
 
-## Contribuir
+## Author
 
-El proyecto sigue **GitHub Flow**:
+**José Alejandro Loaiza López**
 
-1. Crea una rama desde `main`: `feature/descripcion`
-2. Desarrolla y commitea con mensajes claros (`feat:`, `fix:`, `docs:`)
-3. Abre un Pull Request — requiere al menos 1 aprobación
-4. No se permite push directo a `main`
+- GitHub: [@jose-alejandro-loaiza-lopez](https://github.com/jose-alejandro-loaiza-lopez)
+- University: Universidad Central del Valle del Cauca (UCEVA)
+
+## License
+
+This project is shared for academic and portfolio purposes. No license file is currently included.
