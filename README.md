@@ -57,12 +57,20 @@ flutter test
 
 The API and database are documented in [`ecomerk2-users-service`](https://github.com/jose-alejandro-loaiza-lopez/ecomerk2-users-service). Configure the API base URL and environment variables before running the app.
 
-## Author
+## Authors
 
 **José Alejandro Loaiza López**
 
 - GitHub: [@jose-alejandro-loaiza-lopez](https://github.com/jose-alejandro-loaiza-lopez)
 - University: Universidad Central del Valle del Cauca (UCEVA)
+
+**Daniela Gutiérrez Gallego**
+
+- GitHub: [@danielagutierrez-g](https://github.com/danielagutierrez-g)
+
+**Ángel Julián Cuero Jiménez**
+
+- GitHub: [@Angel-Cuero](https://github.com/Angel-Cuero)
 
 ## License
 

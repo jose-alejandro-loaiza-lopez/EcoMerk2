@@ -48,6 +48,23 @@ La documentación de la API está en [`docs.md`](docs.md).
 
 ---
 
+## Autores
+
+**José Alejandro Loaiza López**
+
+- GitHub: [@jose-alejandro-loaiza-lopez](https://github.com/jose-alejandro-loaiza-lopez)
+- Universidad: Universidad Central del Valle del Cauca (UCEVA)
+
+**Daniela Gutiérrez Gallego**
+
+- GitHub: [@danielagutierrez-g](https://github.com/danielagutierrez-g)
+
+**Ángel Julián Cuero Jiménez**
+
+- GitHub: [@Angel-Cuero](https://github.com/Angel-Cuero)
+
+---
+
 ## Contribuir
 
 El proyecto sigue **GitHub Flow**:
